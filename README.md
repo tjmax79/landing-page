@@ -1,1 +1,1 @@
-# landing-page
+This project is built to test my ability to use flex-box and its properties. Also demands that i engage the skills i have acquired in basic html and css to make it look presentable
